@@ -10,7 +10,7 @@ The analysis uses a dataset of **10,000 students from 100 colleges**.
 
 Deans, faculty members, and the Placement Cell need to understand which student factors are associated with successful placements so they can identify students who may need additional support early.
 
-This dashboard aims to provide useful insights into student performance, skills, experience, and placement outcomes.
+This dashboard provides insights into student performance, skills, experience, and placement outcomes.
 
 ## Project Objectives
 
@@ -19,7 +19,7 @@ This dashboard aims to provide useful insights into student performance, skills,
 - Understand the relationship between CGPA, IQ, and placement.
 - Analyse the role of communication skills, internships, and projects.
 - Compare the profiles of placed and unplaced students.
-- Identify employability gaps and areas where students may need improvement.
+- Identify areas where students may need improvement.
 
 ## Dataset Description
 
@@ -113,3 +113,7 @@ These findings show patterns and associations in the dataset and can help the Pl
 This project demonstrates how Power BI can be used to transform raw placement data into meaningful insights. It helps analyse placement trends, compare student profiles, and identify areas where additional student support may be useful.
 
 The goal is to support better, data-driven placement preparation and decision-making.
+
+## Dashboard Preview
+
+![College Placement Dashboard](Screenshots/dashboard_overview.png)
